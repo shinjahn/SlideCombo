@@ -1,5 +1,7 @@
 <template>
 
+<!-- This comment line is to see if git is working-->
+
   <div id="slider">
     <figure>
       <img src="../assets/ComboKimbapRamen.jpg">  
@@ -28,7 +30,7 @@
 
   #slider {
     overflow: hidden;
-    margin-top: -5vh; /*to hide router on top */
+    margin-top: -8vh; /*to hide router on top */
   }
 
   #slider figure {

@@ -1,6 +1,7 @@
 <template>
 
 <!-- This comment line is to see if git is working-->
+<!-- To see if pull will overwrite-->
 
   <div id="slider">
     <figure>

@@ -2,6 +2,7 @@
 
 <!-- This comment line is to see if git is working-->
 <!-- To see if pull will overwrite-->
+<!-- This is third test 12/04/26-->
 
   <div id="slider">
     <figure>
